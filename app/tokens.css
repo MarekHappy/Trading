@@ -1,0 +1,90 @@
+/* ══════════════════════════════════════════════════════════
+   SDÍLENÉ DESIGN TOKENY
+   Jedno místo pro všechny sekce (root, masáže, trading, AI).
+   Změna zde = změna všude.
+   ══════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── Layout ──────────────────────────────────────────── */
+  --topbar-h:  55px;
+  --sidebar-w: 220px;
+
+  /* ── Spacing ─────────────────────────────────────────── */
+  --radius:    10px;
+  --radius-lg: 16px;
+
+  /* ── Sidebar nav ─────────────────────────────────────── */
+  --nav-sidebar-bottom-h: 60px;
+  --nav-item-py:   5px;
+  --nav-item-px:   10px;
+  --nav-gap:       3px;
+  --nav-pad:       4px 8px;
+  --nav-logo-font:     var(--font-inter), system-ui, sans-serif;
+  --nav-logo-pad:      14px 12px;
+  --nav-logo-gap:      8px;
+  --nav-logo-main-size: 1.1rem;
+  --nav-logo-sub-size:  .75rem;
+  --nav-logo-sub-mt:    2px;
+  --nav-logo-lh:        1.2;
+  --nav-logo-align:     center;
+
+  /* ── Sidebar separátory ──────────────────────────────── */
+  --nav-sep-py:     2px;
+  --nav-sep-margin: 1px 0;
+  --nav-sep-line-h: 1px;
+  --nav-sep-line-c: rgba(255,255,255,.28);
+  --nav-sep-label-c: rgba(255,255,255,.35);
+  --nav-sep-label-size: .55rem;
+
+  /* ── Effects ─────────────────────────────────────────── */
+  --transition: .2s cubic-bezier(.4,0,.2,1);
+
+  /* ── Barvy – světlé téma (default) ──────────────────── */
+  --bg:       #faf8f5;
+  --surface:  #ffffff;
+  --surface2: #f2ede7;
+  --border:   rgba(30,10,0,.1);
+  --text:     #1e1a17;
+  --text-dim: #7a6a60;
+  --gold:     #b87a5c;
+  --gold-dim: rgba(184,122,92,.18);
+
+  /* ── Separátory v sidebaru ───────────────────────────── */
+  --nav-sep-line-c:   rgba(0,0,0,.12);
+  --nav-sep-label-c:  rgba(0,0,0,.38);
+
+  /* ── Stíny (světlé) ─────────────────────────────────── */
+  --shadow:    0 1px 4px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.06);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.06);
+
+  /* ── Sekce accent ────────────────────────────────────── */
+  --section-accent:        var(--gold);
+  --section-accent-dim:    rgba(184,122,92,.25);
+  --section-accent-bg:     rgba(184,122,92,.08);
+  --section-accent-border: rgba(184,122,92,.22);
+  --section-accent-faint:  rgba(184,122,92,.05);
+}
+
+/* ── Tmavé téma ─────────────────────────────────────────── */
+[data-theme="dark"] {
+  --bg:       #0a0c0f;
+  --surface:  #111418;
+  --surface2: #181c22;
+  --border:   #1e2530;
+  --text:     #d4cfc7;
+  --text-dim: #8892a8;
+  --gold:     #c8a84b;
+  --gold-dim: #7a6229;
+
+  --nav-sep-line-c:   rgba(255,255,255,.28);
+  --nav-sep-label-c:  rgba(255,255,255,.35);
+
+  --shadow:    0 1px 4px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.25);
+
+  --section-accent:        var(--gold);
+  --section-accent-dim:    var(--gold-dim);
+  --section-accent-bg:     rgba(200,168,75,.1);
+  --section-accent-border: rgba(200,168,75,.2);
+  --section-accent-faint:  rgba(200,168,75,.08);
+}
