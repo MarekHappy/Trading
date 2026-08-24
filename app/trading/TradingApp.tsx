@@ -2321,7 +2321,7 @@ export default function TraderEvolution() {
                     return (
                       <div style={{ display:"flex", flexDirection:"column", alignItems:"center", gap:2 }}>
                         <div style={{ display:"flex", alignItems:"center", gap:9 }}>
-                          <span style={{ fontSize:"1.2rem", lineHeight:1 }}>{pageIcon}</span>
+                          {pageIcon && <span style={{ fontSize:"1.2rem", lineHeight:1, display:"flex", alignItems:"center" }}>{renderNavIcon(pageIcon, 20)}</span>}
                           <span style={{ fontFamily:"'Lexend',sans-serif", fontWeight:800, fontSize:"1.35rem", letterSpacing:".02em", lineHeight:1.1, color: page==="changelog" ? "var(--gold)" : "var(--text)" }}>{label}</span>
                           {page==="changelog" && <span className="nav-badge">v{TRADING_CL_VERSION}</span>}
                           {(page==="wf_masaze" || page==="wf_vyvoj" || page==="wf_beta1" || page==="wf_trading" || page==="wf_personal") && <span className="nav-badge" style={{ cursor:"pointer" }} onClick={() => setWorkflowyChangelog(true)}>v{WORKFLOWY_CL_VERSION}</span>}
